@@ -24,6 +24,15 @@ The project includes:
 - Florida had the largest population increase from 2021 to 2022 at approximately 1.91%.
 - New York had the largest population decline from 2021 to 2022 at approximately -0.91%.
 
+## Visualizations
+
+### Largest State Population Changes
+![Largest State Population Changes](figures/state_population_changes.png)
+
+### 2021 vs. 2022 State Population
+![2021 vs. 2022 State Population](figures/population_2021_vs_2022.png)
+
+
 ## Business Value
 Population trend analysis can help businesses and public-sector organizations understand geographic growth and decline. These insights can support decisions related to market expansion, resource allocation, location strategy, and regional planning.
 
