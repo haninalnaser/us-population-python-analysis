@@ -16,7 +16,7 @@ County-level U.S. population data for 2021 and 2022, provided for a graduate cou
 
 ![Largest State Population Changes](figures/state_population_changes.png)
 
-**2021 vs. 2022 State Population:** each dot is a state. Points close to the diagonal changed very little, which shows that most states moved by less than 1%.
+**2021 vs. 2022 State Population:** each dot is a state. The dots fall almost along a straight diagonal because state populations changed very little in one year (38 of the 51 states changed by less than 1%).
 
 ![2021 vs. 2022 State Population](figures/population_2021_vs_2022.png)
 
